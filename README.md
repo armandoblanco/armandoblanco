@@ -1,31 +1,64 @@
-# Hey, I'm Armando Blanco
+<p align="center">
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=0969DA&center=true&vCenter=true&multiline=true&width=700&height=100&lines=Solution+Engineer+%40+Microsoft+%2F+GitHub;Helping+LATAM+teams+ship+faster+with+Copilot+%26+AI" alt="Typing SVG" /></a>
+</p>
 
-Solution Engineer at Microsoft, focused on GitHub. I help development teams across Latin America adopt GitHub Copilot, AI-assisted workflows, and modern DevOps practices. Most of my day-to-day involves building and delivering hands-on workshops for enterprise customers in financial services, government, energy, and telco.
+<p align="center">
+  <a href="https://www.linkedin.com/in/armbla/"><img src="https://img.shields.io/badge/LinkedIn-armbla-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <img src="https://komarev.com/ghpvc/?username=armandoblanco&style=for-the-badge&color=0969DA&label=PROFILE+VIEWS" />
+</p>
 
-I publish my workshop materials here so others can use them, fork them, and adapt them.
+---
 
-## Workshops
+I build and deliver hands-on workshops for enterprise dev teams across Latin America. My focus is GitHub Copilot, AI-assisted development, and modern DevOps practices. Everything I build for workshops ends up here so others can fork it, adapt it, and run it with their own teams.
 
-**GitHub Copilot Fundamentals (.NET)** — A 2-hour hands-on lab where you build a banking system from scratch using Copilot's Ask, Agent, and Plan modes. Covers custom instructions, scoped instructions, custom agents with frontmatter, prompt files, and the full Copilot Chat workflow. Built with .NET 8 Minimal APIs, Swagger, and xUnit. → [workshop-githubcopilot-basico-net](https://github.com/armandoblanco/workshop-githubcopilot-basico-net)
+## 🧪 Workshops
 
-**Intelligent Apps with GitHub Copilot + Azure OpenAI** — A 2-hour workshop that goes beyond code completion into AI-powered application development. You build a citizen services virtual assistant for a fictional government agency using Flask, Azure OpenAI (GPT-4o), and a simplified RAG pattern that injects real system data into the model's context. Includes Docker containerization and Azure Container Apps deployment as bonus lessons. → [build-intelligent-apps-faster-gobierno](https://github.com/armandoblanco/build-intelligent-apps-faster-gobierno)
+<table>
+  <tr>
+    <td width="50%">
+      <h3><a href="https://github.com/armandoblanco/workshop-githubcopilot-basico-net">GitHub Copilot Fundamentals (.NET)</a></h3>
+      <p><code>2h</code> · <code>.NET 8</code> · <code>Minimal APIs</code> · <code>xUnit</code></p>
+      <p>Build a banking system from scratch using Copilot's Ask, Agent, and Plan modes. Covers custom instructions, custom agents, prompt files, and the full Copilot Chat workflow.</p>
+    </td>
+    <td width="50%">
+      <h3><a href="https://github.com/armandoblanco/build-intelligent-apps-faster-gobierno">Intelligent Apps + Azure OpenAI</a></h3>
+      <p><code>2h</code> · <code>Python</code> · <code>Flask</code> · <code>GPT-4o</code></p>
+      <p>Build a citizen services virtual assistant using a simplified RAG pattern. Injects real system data into Azure OpenAI's context. Includes Docker + Azure Container Apps deployment.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3><a href="https://github.com/armandoblanco/taller-speckit">Spec-Driven Development (Spec Kit)</a></h3>
+      <p><code>3h</code> · <code>.NET 8</code> · <code>Spec Kit CLI</code> · <code>Copilot</code></p>
+      <p>Full spec-to-code lifecycle: constitution → specification → technical plan → task backlog → implementation. Banking REST API as the use case.</p>
+    </td>
+    <td width="50%">
+      <h3><a href="https://github.com/armandoblanco/mar-copilot-demo-repo">Copilot Customization Stack</a></h3>
+      <p><code>Demo</code> · <code>Node.js</code> · <code>Agents</code> · <code>Code Review</code></p>
+      <p>Reference repo for the full Copilot extensibility surface: instructions, scoped instructions, prompt files, skills, custom agents with handoff chains, and Code Review setup.</p>
+    </td>
+  </tr>
+</table>
 
-**Spec-Driven Development with GitHub Spec Kit** — A 3-hour lab focused on the spec-to-code lifecycle. You use Spec Kit's CLI and Copilot to go from a natural language specification to a working banking REST API in .NET, step by step: constitution, specification, technical plan, task backlog, and implementation. → [taller-speckit](https://github.com/armandoblanco/taller-speckit)
+## 🛠️ Tech Stack
 
-## Other tools
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=github,azure,dotnet,cs,py,flask,nodejs,js,docker,terraform,vscode&perline=11" />
+  </a>
+</p>
 
-**Copilot Usage Metrics Report Generator** — Python CLI to pull GitHub Copilot usage metrics from the API at the org level. Useful when you need per-org breakdowns or don't have enterprise-level dashboard access. → [github-copilot-metricas-uso](https://github.com/armandoblanco/github-copilot-metricas-uso)
+## 📊 GitHub Activity
 
-**Copilot Customization Stack Demo** — Reference repo showcasing the full Copilot extensibility surface: custom instructions, scoped instructions, prompt files, agent skills, custom agents with handoff chains, and Code Review configuration. Node.js with intentional bugs for demo purposes. → [mar-copilot-demo-repo](https://github.com/armandoblanco/mar-copilot-demo-repo)
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=armandoblanco&theme=transparent&hide_border=true&ring=0969DA&fire=0969DA&currStreakLabel=0969DA" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=armandoblanco&show_icons=true&theme=transparent&hide_border=true&icon_color=0969DA&title_color=0969DA&include_all_commits=true&count_private=true" width="49%" />
+</p>
 
-## A note on language
+## 🔧 Other Tools
 
-Most workshop content, code comments, and documentation are in **Spanish** — I deliver these to audiences across Latin America. Code identifiers and READMEs follow English conventions where it makes sense.
+**[github-copilot-metricas-uso](https://github.com/armandoblanco/github-copilot-metricas-uso)** — Python CLI to pull Copilot usage metrics from the API at the org level. For when you need per-org breakdowns without enterprise dashboard access.
 
-## Topics I work with
+## 🌎 A note on language
 
-`GitHub Copilot` · `Copilot Agents & Extensions` · `Spec Kit` · `Azure OpenAI` · `GitHub Actions` · `Code Review Automation` · `DevOps Migration (ADO → GitHub)` · `App Modernization`
-
-## Find me elsewhere
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-armbla-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/armbla/)
+Most workshop content and code comments are in **Spanish** — I deliver to audiences across Latin America. Code identifiers and READMEs follow English conventions.
