@@ -1,6 +1,4 @@
-<p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=0969DA&center=true&vCenter=true&multiline=true&width=700&height=100&lines=Solution+Engineer+%40+Microsoft+%2F+GitHub;Helping+LATAM+teams+ship+faster+with+Copilot+%26+AI" alt="Typing SVG" /></a>
-</p>
+<h1 align="center"><img src="https://img.shields.io/badge/Solution%20Engineer-Microsoft%20%2F%20GitHub-0969DA?style=for-the-badge&logo=github&logoColor=white" /></h1>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/armbla/"><img src="https://img.shields.io/badge/LinkedIn-armbla-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
@@ -9,7 +7,9 @@
 
 ---
 
-I build and deliver hands-on workshops for enterprise dev teams across Latin America. My focus is GitHub Copilot, AI-assisted development, and modern DevOps practices. Everything I build for workshops ends up here so others can fork it, adapt it, and run it with their own teams.
+I work with development teams across Latin America helping them adopt GitHub Copilot, AI-assisted workflows, and modern DevOps practices. Most of my time goes into building and delivering hands-on workshops for enterprise customers in **financial services**, **government**, **energy**, **telco**, and **retail**.
+
+Everything I build for those workshops lives here. These repos are not internal — they're meant to be used. **Clone them, fork them, open issues, submit PRs, or just grab what you need and adapt it for your own team.** If you attended one of my workshops and want to revisit the material, or if you're exploring Copilot for your organization, this is the place.
 
 ## 🧪 Workshops
 
