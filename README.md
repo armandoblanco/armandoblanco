@@ -1,8 +1,7 @@
-<h1 align="center"><img src="https://img.shields.io/badge/Solution%20Engineer-Microsoft%20%2F%20GitHub-0969DA?style=for-the-badge&logo=github&logoColor=white" /></h1>
+<h1 align="center"><samp><span style="color:#0969DA">Solution Engineer @ Microsoft / GitHub</span></samp></h1>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/armbla/"><img src="https://img.shields.io/badge/LinkedIn-armbla-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=armandoblanco&style=for-the-badge&color=0969DA&label=PROFILE+VIEWS" />
 </p>
 
 ---
